@@ -1,0 +1,14 @@
+{
+  "name": "stockease",
+  "version": "2.0.0",
+  "private": true,
+  "description": "StockEase inventory management with Supabase authentication and PostgreSQL",
+  "scripts": {
+    "test": "node tests/run-tests.js && bash tests/sql/run-sql-tests.sh",
+    "test:ui": "node tests/run-tests.js",
+    "test:sql": "bash tests/sql/run-sql-tests.sh"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
